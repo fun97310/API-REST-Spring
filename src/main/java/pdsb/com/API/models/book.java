@@ -18,7 +18,7 @@ public class book {
     private long id;
 
     @NotNull
-    @Size(max = 50)
+    @Size(max = 100)
     private String title; 
 
     @Column(columnDefinition = "TEXT")
